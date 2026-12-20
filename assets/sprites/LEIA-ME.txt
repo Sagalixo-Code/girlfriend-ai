@@ -1,0 +1,8 @@
+Coloque aqui os PNGs da sua garota (fundo transparente):
+
+  idle.png     - parada (obrigatorio pra usar arte propria)
+  talk.png     - falando (opcional)
+  loving.png, jealous.png, angry.png, sad.png - uma por humor (opcional)
+
+Sem nenhum arquivo, o app desenha uma chibi original embutida.
+Cheque a licenca do sprite que baixar (alguns exigem credito ou proibem uso comercial).

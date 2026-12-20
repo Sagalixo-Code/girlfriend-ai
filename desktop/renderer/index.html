@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src file: data:; style-src file:; script-src file:">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="bubble" class="hidden" role="status"></div>
+  <form id="chat" class="hidden" autocomplete="off">
+    <input id="input" type="text" maxlength="500" placeholder="escreve aqui e aperta Enter..." spellcheck="false">
+  </form>
+  <div id="girl" title="clica pra conversar (botao direito: menu)">
+    <img id="sprite" alt="Emily" draggable="false">
+    <div id="fallback"></div>
+  </div>
+  <script src="renderer.js"></script>
+</body>
+</html>
